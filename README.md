@@ -101,7 +101,7 @@ Ce projet est sous licence MIT.
 
 ## 👨‍💻 Auteur
 
-Sana Rouch - [@sanarouch](https://github.com/sanarouch)
+Sana Aarouch - [@sanarouch](https://github.com/sanarouch)
 
 ---
 
