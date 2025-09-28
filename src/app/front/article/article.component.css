@@ -1,0 +1,137 @@
+/* Product Detail Styles */
+.product-main-image:hover {
+  transform: scale(1.05);
+  cursor: zoom-in;
+}
+
+.color-option {
+  transition: all 0.2s ease;
+}
+
+.color-option:hover {
+  transform: scale(1.1);
+}
+
+.color-option.active {
+  border-color: var(--primary-500) !important;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Tab Styles */
+.nav-tabs .nav-link {
+  border: none;
+  border-radius: var(--radius-lg);
+  margin-bottom: 0;
+  transition: all 0.2s ease;
+}
+
+.nav-tabs .nav-link.active {
+  background: var(--primary-600);
+  color: white;
+  box-shadow: var(--shadow-md);
+}
+
+.nav-tabs .nav-link:hover:not(.active) {
+  background: var(--primary-50);
+  color: var(--primary-700);
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Price Animation */
+.price-highlight {
+  position: relative;
+  overflow: hidden;
+}
+
+.price-highlight::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: shine 3s infinite;
+}
+
+@keyframes shine {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+/* Input Group Styling */
+.input-group .btn {
+  border-color: var(--gray-300);
+}
+
+.input-group .btn:hover {
+  background: var(--primary-50);
+  border-color: var(--primary-300);
+  color: var(--primary-700);
+}
+
+/* Breadcrumb Styling */
+.breadcrumb-item + .breadcrumb-item::before {
+  content: "›";
+  color: var(--gray-400);
+  font-weight: 700;
+}
+
+.breadcrumb-item.active {
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .display-6 {
+    font-size: 1.75rem;
+  }
+  
+  .d-flex.flex-column.flex-md-row {
+    flex-direction: column;
+  }
+  
+  .position-sticky {
+    position: relative !important;
+  }
+}
+
+/* Tab Content Animation */
+.tab-pane {
+  animation: fadeInUp 0.3s ease-out;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Focus States */
+.input-group .form-control:focus {
+  border-color: var(--primary-500);
+  box-shadow: none;
+}
+
+.input-group .btn:focus {
+  box-shadow: none;
+}
+
+/* Badge Modern */
+.badge-modern {
+  background: linear-gradient(135deg, var(--primary-100), var(--primary-200));
+  color: var(--primary-800);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  border: 1px solid var(--primary-300);
+}

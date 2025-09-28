@@ -1,0 +1,79 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center" routerLink="/">
+      <i class="fas fa-store text-primary me-2"></i>
+      <span class="fw-bold text-dark">TechStore</span>
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navigation -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <!-- Main Navigation -->
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link fw-medium" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+            <i class="fas fa-home me-1"></i>Accueil
+          </a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-medium" href="#" id="categoriesDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fas fa-th-large me-1"></i>Catégories
+          </a>
+          <ul class="dropdown-menu border-0 shadow-lg" aria-labelledby="categoriesDropdown">
+            <li><a class="dropdown-item" href="#"><i class="fas fa-laptop me-2"></i>Électronique</a></li>
+            <li><a class="dropdown-item" href="#"><i class="fas fa-tshirt me-2"></i>Mode Homme</a></li>
+            <li><a class="dropdown-item" href="#"><i class="fas fa-female me-2"></i>Mode Femme</a></li>
+            <li><a class="dropdown-item" href="#"><i class="fas fa-gem me-2"></i>Bijoux</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-medium" href="#">
+            <i class="fas fa-tags me-1"></i>Promotions
+          </a>
+        </li>
+      </ul>
+
+      <!-- Search Bar -->
+      <form class="d-flex me-3" role="search">
+        <div class="input-group">
+          <input class="form-control border-end-0" type="search" placeholder="Rechercher..." aria-label="Search">
+          <button class="btn btn-outline-secondary border-start-0" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </form>
+
+      <!-- User Actions -->
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link position-relative d-flex align-items-center" href="#">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-badge">
+              0
+            </span>
+          </a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fas fa-user-circle"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end border-0 shadow-lg" aria-labelledby="userDropdown">
+            <li><a class="dropdown-item" href="#"><i class="fas fa-user me-2"></i>Mon Profil</a></li>
+            <li><a class="dropdown-item" href="#"><i class="fas fa-box me-2"></i>Mes Commandes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" routerLink="/admin"><i class="fas fa-cog me-2"></i>Administration</a></li>
+            <li><a class="dropdown-item" href="#"><i class="fas fa-sign-out-alt me-2"></i>Déconnexion</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,191 @@
+<div class="dashboard-layout">
+  <div class="row g-0 min-vh-100">
+    <!-- Sidebar -->
+    <div class="col-lg-3 col-xl-2">
+      <app-menu-dashboard></app-menu-dashboard>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="col-lg-9 col-xl-10">
+      <div class="dashboard-content">
+        <!-- Header -->
+        <div class="dashboard-header">
+          <div class="d-flex justify-content-between align-items-center">
+            <div>
+              <h1 class="dashboard-title">Tableau de Bord</h1>
+              <p class="dashboard-subtitle">Bienvenue dans l'administration TechStore</p>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="btn btn-outline-primary">
+                <i class="fas fa-download me-1"></i>Exporter
+              </button>
+              <button class="btn btn-primary-modern">
+                <i class="fas fa-plus me-1"></i>Nouveau
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="row g-4 mb-5">
+          <div class="col-xl-3 col-md-6">
+            <div class="stat-card stat-card-primary">
+              <div class="stat-card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <p class="stat-label">Total Produits</p>
+                    <h3 class="stat-value">1,234</h3>
+                    <div class="stat-trend positive">
+                      <i class="fas fa-arrow-up me-1"></i>+12%
+                    </div>
+                  </div>
+                  <div class="stat-icon">
+                    <i class="fas fa-box"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-xl-3 col-md-6">
+            <div class="stat-card stat-card-success">
+              <div class="stat-card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <p class="stat-label">Commandes</p>
+                    <h3 class="stat-value">856</h3>
+                    <div class="stat-trend positive">
+                      <i class="fas fa-arrow-up me-1"></i>+8%
+                    </div>
+                  </div>
+                  <div class="stat-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-xl-3 col-md-6">
+            <div class="stat-card stat-card-warning">
+              <div class="stat-card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <p class="stat-label">Revenus</p>
+                    <h3 class="stat-value">€45.2K</h3>
+                    <div class="stat-trend positive">
+                      <i class="fas fa-arrow-up me-1"></i>+15%
+                    </div>
+                  </div>
+                  <div class="stat-icon">
+                    <i class="fas fa-euro-sign"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-xl-3 col-md-6">
+            <div class="stat-card stat-card-info">
+              <div class="stat-card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <p class="stat-label">Clients</p>
+                    <h3 class="stat-value">2,847</h3>
+                    <div class="stat-trend positive">
+                      <i class="fas fa-arrow-up me-1"></i>+23%
+                    </div>
+                  </div>
+                  <div class="stat-icon">
+                    <i class="fas fa-users"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="row g-4 mb-5">
+          <div class="col-lg-8">
+            <div class="card-modern h-100">
+              <div class="card-header">
+                <h5 class="card-title mb-0">Actions Rapides</h5>
+              </div>
+              <div class="card-body">
+                <div class="row g-3">
+                  <div class="col-md-4">
+                    <a routerLink="/admin/product/ajouter" class="quick-action-card">
+                      <div class="quick-action-icon bg-primary">
+                        <i class="fas fa-plus"></i>
+                      </div>
+                      <h6>Ajouter Produit</h6>
+                      <p>Créer un nouveau produit</p>
+                    </a>
+                  </div>
+                  <div class="col-md-4">
+                    <a routerLink="/admin/product/liste" class="quick-action-card">
+                      <div class="quick-action-icon bg-success">
+                        <i class="fas fa-list"></i>
+                      </div>
+                      <h6>Gérer Produits</h6>
+                      <p>Modifier les produits existants</p>
+                    </a>
+                  </div>
+                  <div class="col-md-4">
+                    <a href="#" class="quick-action-card">
+                      <div class="quick-action-icon bg-warning">
+                        <i class="fas fa-chart-line"></i>
+                      </div>
+                      <h6>Statistiques</h6>
+                      <p>Voir les performances</p>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-4">
+            <div class="card-modern h-100">
+              <div class="card-header">
+                <h5 class="card-title mb-0">Activité Récente</h5>
+              </div>
+              <div class="card-body">
+                <div class="activity-timeline">
+                  <div class="activity-item">
+                    <div class="activity-icon bg-success">
+                      <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="activity-content">
+                      <p class="activity-text">Nouvelle commande #1234</p>
+                      <small class="activity-time">Il y a 5 min</small>
+                    </div>
+                  </div>
+                  <div class="activity-item">
+                    <div class="activity-icon bg-primary">
+                      <i class="fas fa-box"></i>
+                    </div>
+                    <div class="activity-content">
+                      <p class="activity-text">Produit ajouté au catalogue</p>
+                      <small class="activity-time">Il y a 1h</small>
+                    </div>
+                  </div>
+                  <div class="activity-item">
+                    <div class="activity-icon bg-warning">
+                      <i class="fas fa-user"></i>
+                    </div>
+                    <div class="activity-content">
+                      <p class="activity-text">Nouveau client inscrit</p>
+                      <small class="activity-time">Il y a 2h</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

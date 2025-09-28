@@ -1,0 +1,221 @@
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="container-modern">
+    <div class="row align-items-center min-vh-75">
+      <div class="col-lg-6 order-2 order-lg-1">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Découvrez l'Excellence
+            <span class="text-gradient d-block" style="color: #fbbf24 !important; -webkit-text-fill-color: #fbbf24 !important;">Technologique</span>
+          </h1>
+          <p class="hero-subtitle">
+            Explorez notre collection premium de produits high-tech, mode et lifestyle. 
+            Qualité garantie, livraison rapide.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary-modern btn-lg">
+              <i class="fas fa-shopping-bag me-2"></i>
+              Explorer la Collection
+            </a>
+            <a href="#" class="btn btn-secondary-modern btn-lg">
+              <i class="fas fa-play me-2"></i>
+              Voir la Vidéo
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 order-1 order-lg-2">
+        <div class="hero-image">
+          <img src="https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg" 
+               alt="Hero Product" class="img-fluid">
+          <div class="floating-elements">
+            <div class="floating-element floating-element-1">
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="floating-element floating-element-2">
+              <i class="fas fa-heart"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section">
+  <div class="container-modern">
+    <div class="row text-center">
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-number">10K+</div>
+          <div class="stat-label">Produits</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-number">50K+</div>
+          <div class="stat-label">Clients Satisfaits</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-number">99%</div>
+          <div class="stat-label">Satisfaction</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Support</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="products-section">
+  <div class="container-modern">
+    <!-- Section Header -->
+    <div class="section-header">
+      <h2 class="section-title">
+        <span class="text-gradient">Nos Produits</span> Tendance
+      </h2>
+      <p class="section-subtitle">
+        Découvrez notre sélection soigneusement choisie de produits premium
+      </p>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="category-filters-container">
+      <div class="category-filters">
+        <div class="filter-option">
+          <input type="radio" class="filter-radio" name="category" id="all" checked>
+          <label class="filter-label" for="all">Tous</label>
+        </div>
+        <div class="filter-option">
+          <input type="radio" class="filter-radio" name="category" id="electronics">
+          <label class="filter-label" for="electronics">Électronique</label>
+        </div>
+        <div class="filter-option">
+          <input type="radio" class="filter-radio" name="category" id="fashion">
+          <label class="filter-label" for="fashion">Mode</label>
+        </div>
+        <div class="filter-option">
+          <input type="radio" class="filter-radio" name="category" id="jewelry">
+          <label class="filter-label" for="jewelry">Bijoux</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid">
+      <div class="product-card" *ngFor="let product of products; let i = index" 
+           [style.animation-delay]="(i * 0.1) + 's'">
+        <!-- Product Image -->
+        <div class="product-image-container">
+          <img [src]="product.image" [alt]="product.title" class="product-image">
+          <div class="product-badges" *ngIf="product.rating.rate >= 4.5">
+            <span class="badge badge-bestseller">
+              <i class="fas fa-star me-1"></i>Bestseller
+            </span>
+          </div>
+          <div class="product-actions">
+            <button class="btn btn-action" aria-label="Aperçu rapide">
+              <i class="fas fa-eye"></i>
+            </button>
+            <button class="btn btn-action" aria-label="Ajouter aux favoris">
+              <i class="fas fa-heart"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Product Info -->
+        <div class="product-info">
+          <div class="product-meta">
+            <span class="product-category">{{ product.category | titlecase }}</span>
+            <div class="product-rating">
+              <div class="stars">
+                <i *ngFor="let j of [1,2,3,4,5]" 
+                   [class]="j <= Math.floor(product.rating.rate) ? 'fas fa-star' : 'far fa-star'"></i>
+              </div>
+              <small class="rating-count">({{ product.rating.count }})</small>
+            </div>
+          </div>
+          
+          <h3 class="product-title">{{ product.title }}</h3>
+          <p class="product-description">{{ product.description | slice:0:80 }}...</p>
+          
+          <div class="product-footer">
+            <div class="product-price">
+              <span class="current-price">${{ product.price }}</span>
+              <small class="original-price" *ngIf="product.price < 50">
+                ${{ (product.price * 1.2).toFixed(2) }}
+              </small>
+            </div>
+            <div class="product-buttons">
+              <a [routerLink]="['/product', product.id]" class="btn btn-outline-primary btn-sm">
+                <i class="fas fa-eye me-1"></i>Voir
+              </a>
+              <button class="btn btn-primary-modern btn-sm">
+                <i class="fas fa-cart-plus me-1"></i>Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Load More -->
+    <div class="text-center mt-5">
+      <button class="btn btn-secondary-modern btn-lg">
+        <i class="fas fa-plus me-2"></i>Voir Plus de Produits
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+  <div class="container-modern">
+    <div class="row g-4">
+      <div class="col-md-3 col-6">
+        <div class="feature-item">
+          <div class="feature-icon bg-primary">
+            <i class="fas fa-shipping-fast"></i>
+          </div>
+          <h5 class="feature-title">Livraison Rapide</h5>
+          <p class="feature-description">Livraison gratuite dès 50€</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="feature-item">
+          <div class="feature-icon bg-success">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h5 class="feature-title">Paiement Sécurisé</h5>
+          <p class="feature-description">Transactions 100% sécurisées</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="feature-item">
+          <div class="feature-icon bg-warning">
+            <i class="fas fa-undo"></i>
+          </div>
+          <h5 class="feature-title">Retour Gratuit</h5>
+          <p class="feature-description">30 jours pour changer d'avis</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="feature-item">
+          <div class="feature-icon bg-info">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h5 class="feature-title">Support 24/7</h5>
+          <p class="feature-description">Assistance client dédiée</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

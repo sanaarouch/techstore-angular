@@ -1,0 +1,108 @@
+<div class="sidebar">
+  <div class="sidebar-header">
+    <div class="d-flex align-items-center">
+      <i class="fas fa-store text-primary me-2"></i>
+      <span class="sidebar-brand">TechStore Admin</span>
+    </div>
+  </div>
+  
+  <nav class="sidebar-nav">
+    <div class="nav-section">
+      <h6 class="nav-section-title">PRINCIPAL</h6>
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <a routerLink="/admin" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+            <i class="fas fa-tachometer-alt nav-icon"></i>
+            <span>Tableau de Bord</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="nav-section">
+      <h6 class="nav-section-title">CATALOGUE</h6>
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <a routerLink="/admin/product/liste" class="nav-link" routerLinkActive="active">
+            <i class="fas fa-box nav-icon"></i>
+            <span>Produits</span>
+            <span class="nav-badge">1.2K</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-tags nav-icon"></i>
+            <span>Catégories</span>
+            <span class="nav-badge">12</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/admin/product/ajouter" class="nav-link" routerLinkActive="active">
+            <i class="fas fa-plus nav-icon"></i>
+            <span>Ajouter Produit</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="nav-section">
+      <h6 class="nav-section-title">VENTES</h6>
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-shopping-bag nav-icon"></i>
+            <span>Commandes</span>
+            <span class="nav-badge bg-success">24</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-users nav-icon"></i>
+            <span>Clients</span>
+            <span class="nav-badge">2.8K</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-chart-bar nav-icon"></i>
+            <span>Rapports</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="nav-section">
+      <h6 class="nav-section-title">SYSTÈME</h6>
+      <ul class="nav flex-column">
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-cog nav-icon"></i>
+            <span>Paramètres</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link">
+            <i class="fas fa-user-shield nav-icon"></i>
+            <span>Utilisateurs</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Sidebar Footer -->
+  <div class="sidebar-footer">
+    <div class="user-info">
+      <div class="user-avatar">
+        <i class="fas fa-user"></i>
+      </div>
+      <div class="user-details">
+        <div class="user-name">Admin User</div>
+        <div class="user-role">Administrateur</div>
+      </div>
+    </div>
+    <button class="btn btn-outline-light btn-sm">
+      <i class="fas fa-sign-out-alt"></i>
+    </button>
+  </div>
+</div>

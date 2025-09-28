@@ -1,0 +1,167 @@
+<!-- Newsletter Section -->
+<section class="newsletter-section">
+  <div class="container-modern">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center">
+        <div class="newsletter-content">
+          <h3 class="newsletter-title">Restez Informé</h3>
+          <p class="newsletter-subtitle">
+            Recevez nos dernières offres et nouveautés directement dans votre boîte mail
+          </p>
+          <form class="newsletter-form">
+            <div class="input-group newsletter-input-group">
+              <input type="email" class="form-control newsletter-input" 
+                     placeholder="Votre adresse email" required>
+              <button class="btn btn-primary-modern newsletter-btn" type="submit">
+                <i class="fas fa-paper-plane me-2"></i>S'abonner
+              </button>
+            </div>
+          </form>
+          <p class="newsletter-disclaimer">
+            <i class="fas fa-lock me-1"></i>
+            Vos données sont protégées. Pas de spam, désinscription facile.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Main Footer -->
+<footer class="main-footer">
+  <div class="container-modern">
+    <!-- Footer Content -->
+    <div class="footer-content">
+      <div class="row g-5">
+        <!-- Company Info -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-section">
+            <div class="footer-brand">
+              <i class="fas fa-store text-primary me-2"></i>
+              <span class="brand-name">TechStore</span>
+            </div>
+            <p class="footer-description">
+              Votre destination premium pour les produits high-tech, mode et lifestyle. 
+              Qualité garantie, service client exceptionnel depuis 2020.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <div class="footer-section">
+            <h5 class="footer-title">Navigation</h5>
+            <ul class="footer-links">
+              <li><a routerLink="/">Accueil</a></li>
+              <li><a href="#products">Produits</a></li>
+              <li><a href="#">Catégories</a></li>
+              <li><a href="#">Promotions</a></li>
+              <li><a href="#">Nouveautés</a></li>
+              <li><a href="#">Meilleures Ventes</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="col-lg-2 col-md-6">
+          <div class="footer-section">
+            <h5 class="footer-title">Service Client</h5>
+            <ul class="footer-links">
+              <li><a href="#">Centre d'Aide</a></li>
+              <li><a href="#">Livraison & Retours</a></li>
+              <li><a href="#">Guide des Tailles</a></li>
+              <li><a href="#">Garanties</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Legal -->
+        <div class="col-lg-2 col-md-6">
+          <div class="footer-section">
+            <h5 class="footer-title">Légal</h5>
+            <ul class="footer-links">
+              <li><a href="#">Conditions Générales</a></li>
+              <li><a href="#">Politique de Confidentialité</a></li>
+              <li><a href="#">Mentions Légales</a></li>
+              <li><a href="#">Cookies</a></li>
+              <li><a href="#">RGPD</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-2 col-md-6">
+          <div class="footer-section">
+            <h5 class="footer-title">Contact</h5>
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>123 Rue du Commerce<br>75001 Paris, France</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+33 1 23 45 67 89</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>contact@techstore.fr</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <span>Lun-Ven: 9h-18h<br>Sam: 10h-17h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="copyright">
+            © 2025 TechStore. Tous droits réservés.
+          </p>
+        </div>
+        <div class="col-md-6">
+          <div class="footer-bottom-links">
+            <div class="payment-methods">
+              <span class="payment-label">Paiements acceptés:</span>
+              <div class="payment-icons">
+                <i class="fab fa-cc-visa" title="Visa"></i>
+                <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                <i class="fab fa-cc-paypal" title="PayPal"></i>
+                <i class="fab fa-cc-apple-pay" title="Apple Pay"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" (click)="scrollToTop()" aria-label="Retour en haut">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </div>
+</footer>
