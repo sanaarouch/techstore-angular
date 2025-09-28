@@ -105,4 +105,4 @@ Sana Rouch - [@sanarouch](https://github.com/sanarouch)
 
 ---
 
-**TechStore** - Votre destination premium pour les produits high-tech 🚀
+**TechStore** - Votre destination premium pour les produits high-tech 🚀"# techstore-angular" 
